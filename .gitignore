@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Composer dependencies — install separately, do not commit vendor/
+vendor/
+composer.lock
+
+# Environment files (should never contain credentials)
+.env
+.env.local
